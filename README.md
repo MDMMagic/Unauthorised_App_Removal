@@ -108,3 +108,7 @@ For each detected app the script removes:
 ## License
 
 See [LICENSE](LICENSE).
+
+---
+
+<a href="https://buymeacoffee.com/mdmmagic" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="41" width="174"></a>
